@@ -1,0 +1,41 @@
+# rDBA
+
+Ứng dụng quản trị cơ sở dữ liệu cho **Windows** và **macOS**: MySQL, MariaDB, PostgreSQL, SQLite, SQL Server, Oracle, Cassandra, MongoDB và Redis. Kho này chỉ chứa bản phát hành; tải ở mục [Releases](https://github.com/hikedien/rdba/releases/latest).
+
+## Tải bản nào
+
+| File | Dành cho |
+|---|---|
+| `rDBA-<phiên bản>-windows-x64-portable.zip` | Windows 10/11 64-bit. Giải nén rồi chạy `rDBA.exe`, không cần cài |
+| `rDBA-<phiên bản>-macos-universal.dmg` | macOS 11 trở lên, cả chip Apple và chip Intel. Kéo `rDBA.app` vào Applications |
+| `rDBA-<phiên bản>-macos-universal.zip` | Cùng app như file `.dmg`, dạng zip |
+
+## Chức năng
+
+- **Duyệt và sửa dữ liệu** trên lưới, sửa cấu trúc bảng, nhập và xuất CSV, Excel, JSON, SQL.
+- **Trình soạn SQL:** gợi ý bảng và cột, lọc và tính tổng ngay trên kết quả, vẽ biểu đồ, so hai kết quả, tự commit hoặc rollback bằng tay.
+- **Sao lưu, khôi phục**, so sánh cấu trúc và dữ liệu, chép dữ liệu giữa các hệ cơ sở dữ liệu.
+- **Báo cáo cho DBA:** truy vấn chậm, phiên chặn nhau, index thừa, dung lượng.
+- **Oracle:** nối thẳng không cần Instant Client; gỡ lỗi PL/SQL, biên dịch lại object, xem `DBMS_OUTPUT`.
+- **An toàn:** kết nối chỉ đọc, SSH tunnel, mật khẩu nằm trong kho khóa của hệ điều hành.
+- **Trợ lý AI** (tắt sẵn) dùng khóa API của chính bạn, hoặc Ollama chạy trên máy.
+
+## Lần đầu mở app
+
+- **Windows:** app chưa ký số, nên SmartScreen có thể hiện "Windows protected your PC". Bấm **More info** → **Run anyway**.
+- **macOS:** app chưa được Apple công chứng (notarize), nên lần đầu mở sẽ bị chặn. Vào **Cài đặt hệ thống → Quyền riêng tư & Bảo mật**, kéo xuống và bấm **Vẫn mở**.
+
+## Cập nhật
+
+Mỗi ngày một lần, app hỏi GitHub xem có bản mới không và chỉ báo cho bạn, không tự tải hay cài. Tắt trong **About**. Kết nối và cài đặt nằm ngoài thư mục app, nên thay bản mới không mất.
+
+## Kiểm tra file tải về
+
+Mỗi bản phát hành có `SHA256SUMS.txt`. So mã băm của file bạn tải:
+
+- Windows (PowerShell): `Get-FileHash .\rDBA-1.2.0-windows-x64-portable.zip`
+- macOS (Terminal): `shasum -a 256 rDBA-1.2.0-macos-universal.dmg`
+
+## Tài khoản và điều khoản
+
+Không cần tài khoản để dùng app. Điều khoản sử dụng: <https://auth.vutbay.net/terms/rdba>.
