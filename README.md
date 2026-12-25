@@ -6,9 +6,10 @@
 
 | File | Dành cho |
 |---|---|
-| `rDBA-<phiên bản>-windows-x64-portable.zip` | Windows 10/11 64-bit. Giải nén rồi chạy `rDBA.exe`, không cần cài |
+| `rDBA-<phiên bản>-windows-x64-setup.exe` | Windows 10/11 64-bit, bản cài đặt. Không cần quyền quản trị; gỡ trong Settings → Apps, kết nối và cài đặt vẫn được giữ |
+| `rDBA-<phiên bản>-windows-x64-portable.zip` | Windows 10/11 64-bit, bản portable. Giải nén rồi chạy `rDBA.exe`, không cần cài |
 | `rDBA-<phiên bản>-macos-universal.dmg` | macOS 11 trở lên, cả chip Apple và chip Intel. Kéo `rDBA.app` vào Applications |
-| `rDBA-<phiên bản>-macos-universal.zip` | Cùng app như file `.dmg`, dạng zip |
+| `rDBA-<phiên bản>-macos-universal.zip` | macOS, bản portable. Giải nén rồi chạy |
 
 ## Chức năng
 
@@ -33,7 +34,7 @@ Mỗi ngày một lần, app hỏi GitHub xem có bản mới không và chỉ b
 
 Mỗi bản phát hành có `SHA256SUMS.txt`. So mã băm của file bạn tải:
 
-- Windows (PowerShell): `Get-FileHash .\rDBA-<phiên bản>-windows-x64-portable.zip`
+- Windows (PowerShell): `Get-FileHash .\rDBA-<phiên bản>-windows-x64-setup.exe`
 - macOS (Terminal): `shasum -a 256 rDBA-<phiên bản>-macos-universal.dmg`
 
 ## Tài khoản và điều khoản
