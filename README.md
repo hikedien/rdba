@@ -13,11 +13,11 @@
 ## Chức năng
 
 - **Duyệt và sửa dữ liệu** trên lưới, sửa cấu trúc bảng, nhập và xuất CSV, Excel, JSON, SQL.
-- **Trình soạn SQL:** gợi ý bảng và cột, lọc và tính tổng ngay trên kết quả, vẽ biểu đồ, so hai kết quả, tự commit hoặc rollback bằng tay.
+- **Trình soạn SQL:** gợi ý bảng và cột, lọc và tính tổng ngay trên kết quả, vẽ biểu đồ, so hai kết quả, tự commit hoặc rollback bằng tay. Các tab đang viết dở được mở lại ở lần sau.
 - **Sao lưu, khôi phục**, so sánh cấu trúc và dữ liệu, chép dữ liệu giữa các hệ cơ sở dữ liệu.
 - **Báo cáo cho DBA:** truy vấn chậm, phiên chặn nhau, index thừa, dung lượng.
 - **Oracle:** nối thẳng không cần Instant Client; gỡ lỗi PL/SQL, biên dịch lại object, xem `DBMS_OUTPUT`.
-- **An toàn:** kết nối chỉ đọc, SSH tunnel, mật khẩu nằm trong kho khóa của hệ điều hành.
+- **An toàn:** hỏi lại trước câu lệnh xóa hay sửa cả bảng, kết nối chỉ đọc, SSH tunnel, mật khẩu nằm trong kho khóa của hệ điều hành.
 - **Trợ lý AI** (tắt sẵn) dùng khóa API của chính bạn, hoặc Ollama chạy trên máy.
 
 ## Lần đầu mở app
@@ -33,8 +33,8 @@ Mỗi ngày một lần, app hỏi GitHub xem có bản mới không và chỉ b
 
 Mỗi bản phát hành có `SHA256SUMS.txt`. So mã băm của file bạn tải:
 
-- Windows (PowerShell): `Get-FileHash .\rDBA-1.2.0-windows-x64-portable.zip`
-- macOS (Terminal): `shasum -a 256 rDBA-1.2.0-macos-universal.dmg`
+- Windows (PowerShell): `Get-FileHash .\rDBA-<phiên bản>-windows-x64-portable.zip`
+- macOS (Terminal): `shasum -a 256 rDBA-<phiên bản>-macos-universal.dmg`
 
 ## Tài khoản và điều khoản
 
