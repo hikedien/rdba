@@ -13,7 +13,9 @@
 
 ## Chức năng
 
-- **Duyệt và sửa dữ liệu** trên lưới, dán khối ô từ Excel, hoàn tác và làm lại, sửa cấu trúc bảng, nhập và xuất CSV, Excel, JSON, SQL.
+- **Dễ bắt đầu:** dán link kết nối là form tự điền, có sẵn database mẫu để tập dùng, và lỗi thường gặp được giải thích bằng lời kèm cách xử lý.
+- **Lọc và tìm không cần biết SQL:** chọn cột, phép so sánh và giá trị, hoặc gõ chữ để tìm trong mọi cột.
+- **Duyệt và sửa dữ liệu** trên lưới, chọn giá trị từ lịch, danh sách hoặc bảng liên quan, dán khối ô từ Excel, hoàn tác và làm lại, sửa cấu trúc bảng, nhập và xuất CSV, Excel, JSON, SQL.
 - **Trình soạn SQL:** gợi ý bảng và cột, lọc và tính tổng ngay trên kết quả, vẽ biểu đồ, so hai kết quả, tự commit hoặc rollback bằng tay. Các tab đang viết dở được mở lại ở lần sau.
 - **Kế hoạch thực thi** dạng cây, chỉ ra bước tốn kém và cảnh báo; đo thời gian thật trên PostgreSQL, MySQL, MariaDB, SQL Server.
 - **Sao lưu, khôi phục**, so sánh cấu trúc và dữ liệu, chép dữ liệu giữa các hệ cơ sở dữ liệu.
