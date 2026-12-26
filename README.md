@@ -13,10 +13,11 @@
 
 ## Chức năng
 
-- **Duyệt và sửa dữ liệu** trên lưới, sửa cấu trúc bảng, nhập và xuất CSV, Excel, JSON, SQL.
+- **Duyệt và sửa dữ liệu** trên lưới, dán khối ô từ Excel, hoàn tác và làm lại, sửa cấu trúc bảng, nhập và xuất CSV, Excel, JSON, SQL.
 - **Trình soạn SQL:** gợi ý bảng và cột, lọc và tính tổng ngay trên kết quả, vẽ biểu đồ, so hai kết quả, tự commit hoặc rollback bằng tay. Các tab đang viết dở được mở lại ở lần sau.
+- **Kế hoạch thực thi** dạng cây, chỉ ra bước tốn kém và cảnh báo; đo thời gian thật trên PostgreSQL, MySQL, MariaDB, SQL Server.
 - **Sao lưu, khôi phục**, so sánh cấu trúc và dữ liệu, chép dữ liệu giữa các hệ cơ sở dữ liệu.
-- **Báo cáo cho DBA:** truy vấn chậm, phiên chặn nhau, index thừa, dung lượng.
+- **Báo cáo cho DBA:** truy vấn chậm, phiên chặn nhau, index thừa, dung lượng; biểu đồ trực tiếp của server.
 - **Oracle:** nối thẳng không cần Instant Client; gỡ lỗi PL/SQL, biên dịch lại object, xem `DBMS_OUTPUT`.
 - **An toàn:** hỏi lại trước câu lệnh xóa hay sửa cả bảng, kết nối chỉ đọc, SSH tunnel, mật khẩu nằm trong kho khóa của hệ điều hành.
 - **Trợ lý AI** (tắt sẵn) dùng khóa API của chính bạn, hoặc Ollama chạy trên máy.
